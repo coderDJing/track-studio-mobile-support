@@ -7,6 +7,7 @@
     document.querySelectorAll('[data-zh][data-en]').forEach((node) => {
       node.textContent = node.getAttribute(english ? 'data-en' : 'data-zh')
     })
+    document.getElementById('privacy').href = english ? 'privacy/' : 'privacy/#zh'
     button.textContent = english ? '中文' : 'EN'
     button.setAttribute('aria-label', english ? '切换为中文' : 'Switch to English')
   }
