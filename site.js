@@ -3,7 +3,7 @@
   function setLanguage(language) {
     const english = language === 'en'
     document.documentElement.lang = english ? 'en' : 'zh-Hans'
-    document.title = english ? 'Track Go — Support' : 'Track Go — 使用帮助'
+    document.title = english ? 'Track Go DJ — Support' : 'Track Go DJ — 使用帮助'
     document.querySelectorAll('[data-zh][data-en]').forEach((node) => {
       node.textContent = node.getAttribute(english ? 'data-en' : 'data-zh')
     })

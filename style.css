@@ -306,3 +306,9 @@ footer p {
     margin-top: 20px;
   }
 }
+@media (max-width: 380px) {
+  .header-inner, .brand { gap: 8px; }
+  .header-actions { gap: 8px; }
+  .brand { white-space: nowrap; }
+  #language { padding-inline: 9px; }
+}
